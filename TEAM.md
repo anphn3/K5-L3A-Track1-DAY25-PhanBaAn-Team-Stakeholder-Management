@@ -3,7 +3,7 @@
 - Tên nhóm: **PhanBaAn** (làm cá nhân, chưa ghép nhóm)
 - Trưởng nhóm và tài khoản GitHub: Phan Bá An · `anphn3`
 - Tên dự án, mô tả ngắn và giai đoạn hiện tại: **Trợ lý hỏi đáp học vụ** — chatbot RAG trả lời câu hỏi của sinh viên về quy chế đào tạo, đăng ký học phần, học phí, lịch thi từ văn bản chính thức, mỗi câu kèm trích dẫn, ngoài phạm vi thì chuyển chuyên viên. Giai đoạn: đã có prototype, chuẩn bị xin pilot 4 tuần.
-- Link repo chung của nhóm: [điền link fork sau khi đẩy lên GitHub]
+- Link repo chung của nhóm: https://github.com/anphn3/K5-L3A-Track1-DAY25-PhanBaAn-Team-Stakeholder-Management
 
 ## Thành viên
 
