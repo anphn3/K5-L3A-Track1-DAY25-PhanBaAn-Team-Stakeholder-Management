@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | PhanBaAn (làm cá nhân) |
+| Dự án và việc AI hỗ trợ | Trợ lý hỏi đáp học vụ: chatbot RAG trả lời câu hỏi sinh viên về quy chế, đăng ký học phần, học phí, lịch thi từ văn bản chính thức, kèm trích dẫn |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng: sinh viên, chuyên viên tư vấn học vụ · Quyết định: Trưởng phòng Đào tạo (pilot, dùng chính thức), Trưởng phòng CNTT (cấp quyền hạ tầng) |
+| Giai đoạn hiện tại | Thử nghiệm: đã có prototype, chuẩn bị pilot 4 tuần |
+| Vấn đề cần xử lý tiếp | Xin duyệt pilot và cử chuyên viên chấm bộ test; chưa có bằng chứng chất lượng trên câu hỏi thật |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
